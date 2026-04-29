@@ -16,7 +16,7 @@ Durdurmak için `CTRL + C`.
 
 ## 🎯 Bu proje neden var?
 
-Açık konuşalım: Bu proje teknik olarak hiçbir şey öğretmiyor, yazması da 30 saniye sürdü. **Asıl amacı Termux kullanan Android topluluğunun dikkatini çekmek ve takipçi / yıldız toplamak.** Yani bilinçli olarak "basit ama viral olabilir" diye yazılmış bir şaka projesi. Normalde bu kadar küçük şeyler paylaşmam, hatta biraz utanıyorum 😅 ama görünürlük lazım, o yüzden buradayız. Beğendiyseniz ⭐ atın, sevgiliniz / kankanız için fork'layın, eğlenelim.
+Açık konuşalım: Bu proje teknik olarak hiçbir şey öğretmiyor, yazması da 30 saniye sürdü. **Asıl amacı Termux kullanan Android topluluğunun dikkatini çekmek ve takipçi / yıldız toplamak.** Yani bilinçli olarak "basit ama viral olabilir" diye yazılmış bir proje. Takılmayın eğlenelim.
 
 ---
 
