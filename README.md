@@ -80,3 +80,9 @@ Klavyede `CTRL + C`. Termux'ta `CTRL` tuşu yoksa: **Volume Down + C**.
 ---
 
 > Not: Bu projeyi ciddiye almayın, ama yıldızı ciddiye alın. ⭐
+
+---
+
+## 📬 İletişim
+
+- TikTok: [@ogquzz](https://www.tiktok.com/@ogquzz)
